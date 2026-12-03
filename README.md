@@ -317,6 +317,55 @@ El reconocimiento de voz se configura en español de México (`es-MX`).
 | Encadenamiento hacia adelante | Ejecuta el motor de inferencia |
 | Meta voy a trabajar | Solicita demostrar una meta |
 
+### 🖥️ Procedimiento de uso de las nuevas funcionalidades
+
+Una vez iniciada la aplicación del tercer parcial, se pueden utilizar los siguientes mecanismos desde la interfaz gráfica.
+
+#### 🔄 A. Ejecución del encadenamiento hacia adelante
+
+1. Introducir un hecho en el campo de entrada de oraciones.
+2. Presionar el botón **Procesar**.
+3. Repetir el procedimiento para agregar todos los hechos iniciales.
+4. Introducir las reglas de producción utilizando expresiones condicionales como «Si A entonces B».
+5. Una vez construida la base de conocimientos, presionar **Encadenamiento hacia adelante**.
+6. El sistema evaluará los antecedentes de las reglas y ejecutará aquellas que puedan dispararse.
+7. Se mostrará un reporte con el orden de ejecución, las conclusiones obtenidas y la memoria de trabajo final.
+
+#### 🎯 B. Ejecución del encadenamiento hacia atrás
+
+1. Construir una base de conocimientos introduciendo los hechos y las reglas de producción.
+2. Localizar el campo identificado como **Meta** en la interfaz.
+3. Escribir la proposición que se desea demostrar.
+4. Presionar el botón **Demostrar meta**.
+5. El sistema buscará las reglas que permitan justificar la meta solicitada.
+6. Se mostrarán las reglas utilizadas, las submetas generadas y el resultado de la demostración.
+
+El resultado puede ser:
+
+- ✅ **Meta demostrada:** existe una cadena de hechos y reglas que permite justificar la proposición.
+- ❌ **Meta no demostrada:** no se encontró una cadena suficiente para justificarla.
+
+#### 🎙️ C. Utilización de la interfaz de voz
+
+1. Verificar que el micrófono esté conectado y habilitado en Windows.
+2. Presionar el botón **Dictar / preguntar**.
+3. Esperar la calibración del micrófono y comenzar a hablar.
+4. El sistema capturará el audio y lo convertirá a texto mediante reconocimiento de voz.
+5. La frase reconocida se procesará automáticamente de acuerdo con el tipo de entrada.
+
+**Ejemplos de interacción:**
+
+| Expresión dictada | Acción del sistema |
+|---|---|
+| «Es lunes» | Agrega un hecho a la base de conocimientos. |
+| «Tengo tiempo» | Agrega otro hecho. |
+| «Si es lunes entonces voy a trabajar» | Registra una regla de producción. |
+| «Encadenamiento hacia adelante» | Ejecuta el mecanismo de inferencia hacia adelante. |
+| «Meta voy a trabajar» | Solicita demostrar la meta indicada. |
+| «¿Voy a trabajar?» | Interpreta la pregunta como una meta. |
+
+Una vez procesada la información, el sistema proporciona una respuesta escrita y, cuando corresponde, una respuesta hablada mediante síntesis de voz.
+
 > ⚠️ El reconocimiento de voz mediante Google requiere conexión a Internet. La síntesis de voz mediante `pyttsx3` funciona localmente, sin necesidad de conexión.
 
 ### 4. 🔗 Integración de los mecanismos de inferencia
