@@ -1,0 +1,6 @@
+# Dependencias de la interfaz y del árbol semántico original
+matplotlib>=3.8
+
+# Interfaz de voz: reconocimiento por micrófono y síntesis de voz
+SpeechRecognition[audio]>=3.18.0
+pyttsx3>=2.99
